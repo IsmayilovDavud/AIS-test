@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/import.css">
+</head>
+
+<body class="max-w-1320">
+    <div class="w-full p-[10px]">
+        <main>
+            <form id="productForm" class="flex flex-col gap-[10px] m-[20px]">
+                <div class="flex justify-around m-[20px]">
+                    <div class="p-[5px] w-[40%] flex gap-1">
+                        <label for="SKU_code">Mehsulun kodu:</label>
+                        <input type="text" id="SKU_code" class="border border-black rounded-[5px] w-[50%]" required>
+                    </div>
+
+                    <div class="p-[5px] w-[40%] flex justify-center gap-1">
+                        <label for="SKU_barcode">Mehsulun barkodu:</label>
+                        <input type="text" inputmode="numeric" pattern="[0-9]*" id="SKU_barcode"
+                            class="border border-black rounded-[5px] w-[50%]" required>
+                    </div>
+
+                    <div class="p-[5px] w-[40%] flex justify-center gap-1">
+                        <label for="SKU_name">Mehsulun adi:</label>
+                        <input type="text" id="SKU_name" class="border border-black rounded-[5px] w-[50%]" required>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-[20px] m-[20px] justify-center">
+                    <label for="SKU_size">Mehsulun ölçüləri:</label>
+                    <div id="SKU_size" class="flex justify-between">
+                        <div>
+                            <label for="Height">Hündürlük:</label>
+                            <input type="text" inputmode="numeric" pattern="[0-9]*" id="Height"
+                                class="border border-black rounded-[5px]" required>
+                        </div>
+                        <div>
+                            <label for="Width">En:</label>
+                            <input type="text" inputmode="numeric" pattern="[0-9]*" id="Width"
+                                class="border border-black rounded-[5px]" required>
+                        </div>
+                        <div>
+                            <label for="Length">Uzunluq:</label>
+                            <input type="text" inputmode="numeric" pattern="[0-9]*" id="Length"
+                                class="border border-black rounded-[5px]" required>
+                        </div>
+                        <div>
+                            <label for="Weight">Çəki:</label>
+                            <input type="text" inputmode="numeric" pattern="[0-9]*" id="Weight"
+                                class="border border-black rounded-[5px]" required>
+                        </div>
+                        <div>
+                            <label for="Unit">Ölçü dəyəri:</label>
+                            <select id="Unit" class="border border-black rounded-[5px]" required>
+                                <option value="">Seç...</option>
+                                <option value="Ədəd">Ədəd</option>
+                                <option value="Kg">Kg</option>
+                                <option value="Metr">Metr</option>
+                                <option value="Qutu">Qutu</option>
+                            </select>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <button type="button" id="Add"
+                                class="bg-blue-600 py-[5px] px-[15px] rounded-[5px] text-white">
+                                Əlavə et
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </form>
+
+            <table class="border border-black m-5 w-full">
+                <thead>
+                    <tr>
+                        <th class="border border-black p-1">Kod</th>
+                        <th class="border border-black p-1">Barkod</th>
+                        <th class="border border-black p-1">Ad</th>
+                        <th class="border border-black p-1">Ölçü</th>
+                        <th class="border border-black p-1">Ölçülər</th>
+                        <th class="border border-black p-1">Çəki</th>
+                        <th class="border border-black p-1">Əməliyyatlar</th>
+                    </tr>
+                </thead>
+                <tbody id="Tbody"></tbody>
+            </table>
+
+        </main>
+
+        <div class="relative mt-4">
+            <a href="pages/approvedSKUs.html" class="text-blue-600 hover:underline" target="_blank" >
+                Data base confirm olanlar buraya gedir!!!
+            </a>
+        </div>
+    </div>
+
+    <script  src="js/app.js"></script>
+
+</body>
+
+</html>

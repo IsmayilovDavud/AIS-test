@@ -2,51 +2,51 @@
   "locations": [],
   "approvedSKUs": [
     {
-      "id": "4ac5",
-      "SKU_code": {},
-      "SKU_barcode": {},
-      "SKU_name": {},
-      "Unit": {
-        "0": {},
-        "1": {},
-        "2": {},
-        "3": {}
-      },
-      "Height": {},
-      "Width": {},
-      "Length": {},
-      "Weight": {
-        "0": {},
-        "1": {},
-        "2": {},
-        "3": {}
-      }
-    }
-  ],
-  "newSKUs": [
-    {
-      "id": "b610",
-      "SKU_code": "asd",
-      "SKU_barcode": "wdw",
-      "SKU_name": "asd",
-      "Unit": "Metr",
-      "Height": "1",
-      "Width": "1",
-      "Length": "1",
-      "Weight": "Metr"
-    },
-    {
-      "id": "976d",
-      "SKU_code": "sgdf",
-      "SKU_barcode": "asfsdgf",
-      "SKU_name": "asdafds",
-      "Unit": "Metr",
+      "id": "3fd5",
+      "SKU_code": "SKUcode",
+      "SKU_barcode": "Barcode",
+      "SKU_name": "Name",
+      "Unit": "Ədəd",
       "Height": "10",
       "Width": "20",
       "Length": "30",
-      "Weight": "Metr"
+      "Weight": "50"
+    },
+    {
+      "id": "3fd5",
+      "SKU_code": "SKUcode",
+      "SKU_barcode": "Barcode",
+      "SKU_name": "Name",
+      "Unit": "Ədəd",
+      "Height": "10",
+      "Width": "20",
+      "Length": "30",
+      "Weight": "50"
+    },
+    {
+      "id": "3fd5",
+      "SKU_code": "SKUcode",
+      "SKU_barcode": "Barcode",
+      "SKU_name": "Name",
+      "Unit": "Ədəd",
+      "Height": "10",
+      "Width": "20",
+      "Length": "30",
+      "Weight": "50"
+    },
+    {
+      "id": "c0e4",
+      "SKU_code": "SKU-CODE",
+      "SKU_barcode": "123456789",
+      "SKU_name": "SKU-NAME",
+      "Unit": "Ədəd",
+      "Height": "5",
+      "Width": "15",
+      "Length": "25",
+      "Weight": "100"
     }
   ],
+  "newSKUs": [],
   "inventory": [],
   "INBOrders": [],
   "OUTOrders": []

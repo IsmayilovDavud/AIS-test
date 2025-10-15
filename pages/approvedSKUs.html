@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="max-w-1320">
+    <div class="w-full p-[10px]">
+        <section class="flex flex-col gap-[10px] m-[20px]">
+            <div class="flex justify-around m-[20px]">
+                <div class="p-[5px] w-[40%] flex gap-1">
+                    <label for="SKU_code">Mehsulun kodu:</label>
+                    <input type="text" id="SKU_code" class="border border-black rounded-[5px] w-[50%]" >
+                </div>
+                <div class="p-[5px] w-[40%] flex justify-center gap-1">
+                    <label for="SKU_barcode">Mehsulun barkodu:</label>
+                    <input  type="text" inputmode="numeric" pattern="[0-9]" id="SKU_barcode" class="border border-black rounded-[5px] w-[50%]">
+                </div>
+                <div class="p-[5px] w-[40%] flex justify-center gap-1">
+                    <label for="SKU_name">Mehsulun adi:</label>
+                    <input type="text" id="SKU_name" class="border border-black rounded-[5px] w-[50%]">
+                </div>
+            </div>
+            <div class="flex items-center justify-end gap-[10px]">
+                <button class="bg-blue-600 py-[5px] px-[15px] rounded-[5px] text-white" id="Search">Axtar</button>
+                <button class="bg-green-600 py-[5px] px-[15px] rounded-[5px] text-white" id="Export">Excel.xls Endir</button>
+            </div>
+        </section>
+        <section class="m-[20px]">
+            <table class="w-full border border-black">
+                <thead>
+                    <tr>
+                        <th class="border border-black bg-blue-100">Mehsulun kodu</th>
+                        <th class="border border-black bg-blue-100">Mehsulun barkodu</th>
+                        <th class="border border-black bg-blue-100">Mehsulun adi</th>  
+                        <th class="border border-black bg-blue-100">Olcu deyeri</th>
+                        <th class="border border-black bg-blue-100">Mehsulun olcusu</th>
+                        <th class="border border-black bg-blue-100">Mehsulun Cekisi</th>
+                        <th class="border border-black bg-blue-100">Yaranma tarixi</th>
+                    </tr>
+                </thead>
+                <tbody id="Tbody">
+                    <tr class="h-[30px]">
+                        <th class="border border-black">Test1</th>
+                        <th class="border border-black">Test1</th>
+                        <th class="border border-black">Test1</th>  
+                        <th class="border border-black">Eded</th>
+                        <th class="border border-black">10x30x20</th>
+                        <th class="border border-black">50 qr</th>
+                        <th class="border border-black">01.01.2025</th>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+<script src="/js/approved.js"></script>
+
+</body>
+</html>
