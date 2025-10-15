@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="max-w-1320">
+    <div class="w-full p-[10px]">
+        <main>
+            <section class="flex flex-col gap-[10px] m-[20px]">
+                <div class="flex justify-around m-[20px]">
+                    <div class="p-[5px] w-[40%] flex gap-1">
+                        <label for="SKU_code">Mehsulun kodu:</label>
+                        <input type="text" id="SKU_code" class="border border-black rounded-[5px] w-[50%]">
+                    </div>
+                    <div class="p-[5px] w-[40%] flex justify-center gap-1">
+                        <label for="SKU_barcode">Mehsulun barkodu:</label>
+                        <input  type="text" inputmode="numeric" pattern="[0-9]" id="SKU_barcode" class="border border-black rounded-[5px] w-[50%]">
+                    </div>
+                    <div class="p-[5px] w-[40%] flex justify-center gap-1">
+                        <label for="SKU_name">Mehsulun adi:</label>
+                        <input type="text" id="SKU_name" class="border border-black rounded-[5px] w-[50%]">
+                    </div>
+                </div>
+                <div class="flex flex-col gap-[20px] m-[20px] justify-center">
+                    <label for="SKU_size">Mehsulun olculeri:</label>
+                    <div id="SKU_size" class="flex justify-between ">
+                        <div>
+                            <label for="Height">Hundurluk:</label>
+                            <input  type="text" inputmode="numeric" pattern="[0-9]*" id="Height" class="border border-black rounded-[5px]">
+                        </div>
+                        <div>
+                            <label for="Width">En:</label>
+                            <input  type="text" inputmode="numeric" pattern="[0-9]*" id="Width" class="border border-black rounded-[5px]">
+                        </div>
+                        <div>
+                            <label for="Length">Uzunluq:</label>
+                            <input  type="text" inputmode="numeric" pattern="[0-9]*" id="Length" class="border border-black rounded-[5px]">
+                        </div>
+                        <div>
+                            <label for="Weight">Ceki:</label>
+                            <input  type="text" inputmode="numeric" pattern="[0-9]*" id="Weight" class="border border-black rounded-[5px]">
+                        </div>
+                        <div>
+                            <label for="Unit">Olcu deyeri:</label>
+                            <select name="" id="Unit" class="border border-black rounded-[5px]">
+                                <option value="Eded">Eded</option>
+                                <option value="Kg">Kg</option>
+                                <option value="Metr">Metr</option>
+                                <option value="Qutu">Qutu</option>
+                            </select>
+                        </div>
+                        <div class="flex items-center justify-center">
+                            <button class="bg-blue-600 py-[5px] px-[15px] rounded-[5px] text-white" id="Add">Elave et</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="m-[20px]">
+                <table class="w-full border border-black">
+                    <thead>
+                        <tr>
+                            <th class="border border-black">Mehsulun kodu</th>
+                            <th class="border border-black">Mehsulun barkodu</th>
+                            <th class="border border-black">Mehsulun adi</th>  
+                            <th class="border border-black">Olcu deyeri</th>
+                            <th class="border border-black">Mehsulun olcusu</th>
+                            <th class="border border-black">Mehsulun Cekisi</th>
+                            <th class="border border-black">Tesdiq</th>
+                        </tr>
+                    </thead>
+                    <tbody id="Tbody">
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+<script src="./main.js"></script>
+
+</body>
+</html>

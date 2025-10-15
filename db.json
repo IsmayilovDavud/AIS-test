@@ -1,0 +1,53 @@
+{
+  "locations": [],
+  "approvedSKUs": [
+    {
+      "id": "4ac5",
+      "SKU_code": {},
+      "SKU_barcode": {},
+      "SKU_name": {},
+      "Unit": {
+        "0": {},
+        "1": {},
+        "2": {},
+        "3": {}
+      },
+      "Height": {},
+      "Width": {},
+      "Length": {},
+      "Weight": {
+        "0": {},
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    }
+  ],
+  "newSKUs": [
+    {
+      "id": "b610",
+      "SKU_code": "asd",
+      "SKU_barcode": "wdw",
+      "SKU_name": "asd",
+      "Unit": "Metr",
+      "Height": "1",
+      "Width": "1",
+      "Length": "1",
+      "Weight": "Metr"
+    },
+    {
+      "id": "976d",
+      "SKU_code": "sgdf",
+      "SKU_barcode": "asfsdgf",
+      "SKU_name": "asdafds",
+      "Unit": "Metr",
+      "Height": "10",
+      "Width": "20",
+      "Length": "30",
+      "Weight": "Metr"
+    }
+  ],
+  "inventory": [],
+  "INBOrders": [],
+  "OUTOrders": []
+}
