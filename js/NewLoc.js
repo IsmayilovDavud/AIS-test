@@ -18,7 +18,7 @@ addBtn.addEventListener("click", () => {
     for (c = cergeStart.value;c <= cergeEnd.value; c++) {
     let location = "";
         for (b = bolumStart.value; b <= bolumEnd.value; b++) {
-            for (r = refStart.value; r <= refEnd; r++) {
+            for (r = refStart.value; r <= refEnd.value; r++) {
                 for (h = hisseStart.value; h <= hisseEnd.value; h++) {
                     location = c + "." + b + "." + r + "." + h
                 }

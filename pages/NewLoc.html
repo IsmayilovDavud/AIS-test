@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="az">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Yeni Lokasiyalar</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
+
 <body class="bg-gray-100 min-h-screen p-8">
   <div class="max-w-6xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
     <h1 class="text-2xl font-bold mb-6 text-center text-gray-800">Yeni Lokasiya Yarat</h1>
@@ -16,36 +18,44 @@
       <div>
         <label class="block text-sm font-medium mb-1 text-gray-700">Cərgə</label>
         <div class="flex items-center space-x-2">
-          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="cergeStart" placeholder="Başlanğıc">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="cergeStart"
+            placeholder="Başlanğıc">
           <span>-</span>
-          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="cergeEnd" placeholder="Son">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="cergeEnd"
+            placeholder="Son">
         </div>
       </div>
 
       <div>
         <label class="block text-sm font-medium mb-1 text-gray-700">Bölüm</label>
         <div class="flex items-center space-x-2">
-          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="bolumStart" placeholder="Başlanğıc">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="bolumStart"
+            placeholder="Başlanğıc">
           <span>-</span>
-          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="bolumEnd" placeholder="Son">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="bolumEnd"
+            placeholder="Son">
         </div>
       </div>
 
       <div>
         <label class="block text-sm font-medium mb-1 text-gray-700">Rəf</label>
         <div class="flex items-center space-x-2">
-          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="refStart" placeholder="Başlanğıc">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="refStart"
+            placeholder="Başlanğıc">
           <span>-</span>
-          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="refEnd" placeholder="Son">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="refEnd"
+            placeholder="Son">
         </div>
       </div>
 
       <div>
         <label class="block text-sm font-medium mb-1 text-gray-700">Hissə</label>
         <div class="flex items-center space-x-2">
-          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="hisseStart" placeholder="Başlanğıc">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="hisseStart"
+            placeholder="Başlanğıc">
           <span>-</span>
-          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="hisseEnd" placeholder="Son">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="hisseEnd"
+            placeholder="Son">
         </div>
       </div>
 
@@ -102,8 +112,10 @@
 
     <div class="flex flex-wrap gap-3 mb-8">
       <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700" id="addBtn">Əlavə et</button>
-      <button class="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600" id="batchUpload">Batch yüklə</button>
-      <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700" id="batchConfirm">Batch təsdiqlə</button>
+      <button class="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600" id="batchUpload">Batch
+        yüklə</button>
+      <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700" id="batchConfirm">Batch
+        təsdiqlə</button>
       <button class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700" id="batchDelete">Batch sil</button>
     </div>
 
@@ -125,6 +137,7 @@
       </table>
     </div>
   </div>
-   <script src="/js/NewLoc.js"></script>
+  <script src="/js/NewLoc.js"></script>
 </body>
+
 </html>

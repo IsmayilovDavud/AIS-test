@@ -22,6 +22,39 @@
       "Width": "20",
       "Length": "30",
       "Weight": "50"
+    },
+    {
+      "id": "6e7c",
+      "SKU_code": "Ea et id voluptate",
+      "SKU_barcode": "Nisi blanditiis ut e",
+      "SKU_name": "Amaya Moses",
+      "Unit": "Kg",
+      "Height": "Explicabo Id corrup",
+      "Width": "Sit dolores est aspe",
+      "Length": "Et eos veniam sit",
+      "Weight": "Nam ipsum saepe eni"
+    },
+    {
+      "id": "aba7",
+      "SKU_code": "Molestiae ipsa exer",
+      "SKU_barcode": "Quia libero ut facil",
+      "SKU_name": "Justin French",
+      "Unit": "Qutu",
+      "Height": "Quaerat quibusdam ip",
+      "Width": "Consequat Soluta eo",
+      "Length": "Quisquam nostrum eiu",
+      "Weight": "Consequuntur quis al"
+    },
+    {
+      "id": "4235",
+      "SKU_code": "Quia qui rerum simil",
+      "SKU_barcode": "Rerum in tempor id e",
+      "SKU_name": "Rana Matthews",
+      "Unit": "Kg",
+      "Height": "Et ea ipsum adipisic",
+      "Width": "Eos et dolor doloru",
+      "Length": "Do in vel exercitati",
+      "Weight": "Natus molestias aut"
     }
   ],
   "newSKUs": [],
