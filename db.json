@@ -22,28 +22,6 @@
       "Width": "20",
       "Length": "30",
       "Weight": "50"
-    },
-    {
-      "id": "3fd5",
-      "SKU_code": "SKUcode",
-      "SKU_barcode": "Barcode",
-      "SKU_name": "Name",
-      "Unit": "Ədəd",
-      "Height": "10",
-      "Width": "20",
-      "Length": "30",
-      "Weight": "50"
-    },
-    {
-      "id": "c0e4",
-      "SKU_code": "SKU-CODE",
-      "SKU_barcode": "123456789",
-      "SKU_name": "SKU-NAME",
-      "Unit": "Ədəd",
-      "Height": "5",
-      "Width": "15",
-      "Length": "25",
-      "Weight": "100"
     }
   ],
   "newSKUs": [],

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yeni Lokasiyalar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen p-8">
+  <div class="max-w-6xl mx-auto bg-white p-8 rounded-2xl shadow-lg">
+    <h1 class="text-2xl font-bold mb-6 text-center text-gray-800">Yeni Lokasiya Yarat</h1>
+
+    <!-- FORM -->
+    <form id="locationForm" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Cərgə</label>
+        <div class="flex items-center space-x-2">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="cergeStart" placeholder="Başlanğıc">
+          <span>-</span>
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="cergeEnd" placeholder="Son">
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Bölüm</label>
+        <div class="flex items-center space-x-2">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="bolumStart" placeholder="Başlanğıc">
+          <span>-</span>
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="bolumEnd" placeholder="Son">
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Rəf</label>
+        <div class="flex items-center space-x-2">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="refStart" placeholder="Başlanğıc">
+          <span>-</span>
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="refEnd" placeholder="Son">
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Hissə</label>
+        <div class="flex items-center space-x-2">
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="hisseStart" placeholder="Başlanğıc">
+          <span>-</span>
+          <input type="number" class="w-1/2 border rounded-lg p-2 focus:ring focus:ring-blue-200" id="hisseEnd" placeholder="Son">
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Zona</label>
+        <select class="w-full border rounded-lg p-2 focus:ring focus:ring-blue-200" id="zona">
+          <option value="A">A</option>
+          <option value="B">B</option>
+          <option value="C">C</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Toplama prioriteti</label>
+        <input type="number" class="w-full border rounded-lg p-2 focus:ring focus:ring-blue-200" id="priority">
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Toplama ardıcıllığı</label>
+        <input type="number" class="w-full border rounded-lg p-2 focus:ring focus:ring-blue-200" id="sequence">
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Saxlama tipi</label>
+        <select class="w-full border rounded-lg p-2 focus:ring focus:ring-blue-200" id="storageType">
+          <option value="Single">Single</option>
+          <option value="Multiple">Multiple</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Lokasiya tipi</label>
+        <select class="w-full border rounded-lg p-2 focus:ring focus:ring-blue-200" id="locationType">
+          <option value="Rack">Rack</option>
+          <option value="Shelve">Shelve</option>
+          <option value="Waiting zone">Waiting zone</option>
+        </select>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1 text-gray-700">Seçim</label>
+        <div class="flex space-x-4">
+          <label class="flex items-center space-x-1">
+            <input type="radio" name="tekcut" value="Tək" class="accent-blue-600">
+            <span>Tək</span>
+          </label>
+          <label class="flex items-center space-x-1">
+            <input type="radio" name="tekcut" value="Cüt" class="accent-blue-600">
+            <span>Cüt</span>
+          </label>
+        </div>
+      </div>
+    </form>
+
+    <div class="flex flex-wrap gap-3 mb-8">
+      <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700" id="addBtn">Əlavə et</button>
+      <button class="bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600" id="batchUpload">Batch yüklə</button>
+      <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700" id="batchConfirm">Batch təsdiqlə</button>
+      <button class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700" id="batchDelete">Batch sil</button>
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="min-w-full border text-sm text-gray-700">
+        <thead class="bg-gray-200">
+          <tr>
+            <th class="border px-3 py-2 text-center"><input type="checkbox" id="checkAll" class="accent-blue-600"></th>
+            <th class="border px-4 py-2">Lokasiya</th>
+            <th class="border px-4 py-2">Zona</th>
+            <th class="border px-4 py-2">Lokasiya tipi</th>
+            <th class="border px-4 py-2">Toplama prioriteti</th>
+            <th class="border px-4 py-2">Toplama ardıcıllığı</th>
+            <th class="border px-4 py-2">Saxlama tipi</th>
+            <th class="border px-4 py-2">Təsdiq</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody" class="bg-white"></tbody>
+      </table>
+    </div>
+  </div>
+   <script src="/js/NewLoc.js"></script>
+</body>
+</html>
